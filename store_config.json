@@ -1,0 +1,22 @@
+{
+    "stores": {
+        "1": {
+            "name": "Pune Central",
+            "city": "Pune"
+        },
+        "2": {
+            "name": "Mumbai West",
+            "city": "Mumbai"
+        },
+        "3": {
+            "name": "Navi Mumbai Hub",
+            "city": "Panvel"
+        }
+    },
+    "categories": {
+        "Electronics": "CAT-1",
+        "Clothing": "CAT-2",
+        "Grocery": "CAT-3",
+        "Home": "CAT-4"
+    }
+}
